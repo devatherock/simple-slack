@@ -7,7 +7,7 @@ WORKDIR /home/workspace
 RUN go build -o bin/ ./cmd/plugin
 
 
-FROM alpine:3.24.4
+FROM alpine:3.25.0
 
 LABEL maintainer="devatherock@gmail.com"
 
